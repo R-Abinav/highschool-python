@@ -1,0 +1,5 @@
+k=open("testfile.txt",'r')
+print(k.tell())
+k.seek(5)
+print(k.tell())
+print(k.read())
